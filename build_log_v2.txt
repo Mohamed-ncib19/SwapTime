@@ -1,0 +1,98 @@
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:dataBindingMergeDependencyArtifactsDebug UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:dataBindingGenBaseClassesDebug UP-TO-DATE
+> Task :app:generateDebugBuildConfig UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+
+> Task :app:compileDebugJavaWithJavac
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+E:\4eme\android\SWAPTIME\app\src\main\java\com\example\swaptime\data\model\Request.java:9: warning: id_user column references a foreign key but it is not part of an index. This may trigger full table scans whenever parent table is modified so you are highly advised to create an index that covers this column.
+public class Request {
+       ^
+E:\4eme\android\SWAPTIME\app\src\main\java\com\example\swaptime\data\model\Offer.java:12: warning: id_demande column references a foreign key but it is not part of an index. This may trigger full table scans whenever parent table is modified so you are highly advised to create an index that covers this column.
+public class Offer {
+       ^
+E:\4eme\android\SWAPTIME\app\src\main\java\com\example\swaptime\data\model\Offer.java:12: warning: id_user column references a foreign key but it is not part of an index. This may trigger full table scans whenever parent table is modified so you are highly advised to create an index that covers this column.
+public class Offer {
+       ^
+E:\4eme\android\SWAPTIME\app\src\main\java\com\example\swaptime\data\DataRepository.java:107: error: cannot find symbol
+        return requestDao.getAllOffersExcludingUser(userId);
+                         ^
+  symbol:   method getAllOffersExcludingUser(int)
+  location: variable requestDao of type RequestDao
+E:\4eme\android\SWAPTIME\app\src\main\java\com\example\swaptime\data\DataRepository.java:111: error: cannot find symbol
+        return requestDao.getOffersByCategoryExcludingUser(category, userId);
+                         ^
+  symbol:   method getOffersByCategoryExcludingUser(String,int)
+  location: variable requestDao of type RequestDao
+E:\4eme\android\SWAPTIME\app\src\main\java\com\example\swaptime\data\DataRepository.java:204: error: cannot find symbol
+            requestDao.deleteOffer(requestId);
+                      ^
+  symbol:   method deleteOffer(int)
+  location: variable requestDao of type RequestDao
+E:\4eme\android\SWAPTIME\app\src\main\java\com\example\swaptime\ui\profile\ManageOffersAdapter.java:72: error: cannot find symbol
+        holder.tvCategory.setText(item.request.categorie);
+                                              ^
+  symbol:   variable categorie
+  location: variable request of type Request
+E:\4eme\android\SWAPTIME\app\src\main\java\com\example\swaptime\ui\profile\ManageOffersAdapter.java:73: error: cannot find symbol
+        holder.tvDate.setText(dateFormat.format(new Date(item.request.date_pub)));
+                                                                     ^
+  symbol:   variable date_pub
+  location: variable request of type Request
+E:\4eme\android\SWAPTIME\app\src\main\java\com\example\swaptime\ui\profile\ManageOffersAdapter.java:78: error: cannot find symbol
+            holder.tvRequestCount.setTextColor(context.getResources().getColor(R.color.purple_500));
+                                                                                      ^
+  symbol:   variable purple_500
+  location: class color
+E:\4eme\android\SWAPTIME\app\src\main\java\com\example\swaptime\ui\profile\ManageOffersAdapter.java:128: error: cannot find symbol
+                    chipStatus.setChipBackgroundColorResource(R.color.teal_200);
+                                                                     ^
+  symbol:   variable teal_200
+  location: class color
+E:\4eme\android\SWAPTIME\app\src\main\java\com\example\swaptime\ui\profile\ManageOffersAdapter.java:138: error: cannot find symbol
+                    chipStatus.setChipBackgroundColorResource(R.color.purple_200);
+                                                                     ^
+  symbol:   variable purple_200
+  location: class color
+E:\4eme\android\SWAPTIME\app\src\main\java\com\example\swaptime\ui\profile\UserProfileDialog.java:73: error: cannot find symbol
+        tvJoinDate.setText("Member since " + sdf.format(new Date(user.join_date)));
+                                                                     ^
+  symbol:   variable join_date
+  location: variable user of type User
+Note: E:\4eme\android\SWAPTIME\app\src\main\java\com\example\swaptime\ui\profile\ManageOffersAdapter.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+9 errors
+6 warnings
+
+> Task :app:compileDebugJavaWithJavac FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugJavaWithJavac'.
+> Compilation failed; see the compiler error output for details.
+
+* Try:
+> Run with --info option to get more log output.
+> Run with --scan to get full insights.
+
+BUILD FAILED in 4s
+17 actionable tasks: 1 executed, 16 up-to-date

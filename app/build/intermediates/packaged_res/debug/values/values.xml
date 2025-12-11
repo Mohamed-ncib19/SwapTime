@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#FAFAFA</color>
+    <color name="category_art">#F43F5E</color>
+    <color name="category_cooking">#EF4444</color>
+    <color name="category_language">#10B981</color>
+    <color name="category_music">#7C3AED</color>
+    <color name="category_other">#78716C</color>
+    <color name="category_sports">#F59E0B</color>
+    <color name="category_tech">#06B6D4</color>
+    <color name="error">#EF4444</color>
+    <color name="on_background">#171717</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_primary_container">#2E1065</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="on_secondary_container">#155E75</color>
+    <color name="on_surface">#171717</color>
+    <color name="on_surface_variant">#57534E</color>
+    <color name="on_tertiary">#FFFFFF</color>
+    <color name="on_tertiary_container">#881337</color>
+    <color name="outline">#A8A29E</color>
+    <color name="overlay_dark">#80000000</color>
+    <color name="overlay_light">#1A000000</color>
+    <color name="primary">#7C3AED</color>
+    <color name="primary_container">#DDD6FE</color>
+    <color name="secondary">#06B6D4</color>
+    <color name="secondary_container">#CFFAFE</color>
+    <color name="success">#10B981</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F5F5F4</color>
+    <color name="tertiary">#F43F5E</color>
+    <color name="tertiary_container">#FFE4E6</color>
+    <color name="warning">#F59E0B</color>
+    <dimen name="button_corner_radius">8dp</dimen>
+    <dimen name="button_height">48dp</dimen>
+    <dimen name="card_corner_radius">12dp</dimen>
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="card_margin">8dp</dimen>
+    <dimen name="icon_lg">32dp</dimen>
+    <dimen name="icon_md">24dp</dimen>
+    <dimen name="icon_sm">20dp</dimen>
+    <dimen name="icon_xl">48dp</dimen>
+    <dimen name="profile_picture_lg">80dp</dimen>
+    <dimen name="profile_picture_md">48dp</dimen>
+    <dimen name="profile_picture_sm">32dp</dimen>
+    <dimen name="profile_picture_xl">120dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="text_2xl">24sp</dimen>
+    <dimen name="text_3xl">30sp</dimen>
+    <dimen name="text_lg">18sp</dimen>
+    <dimen name="text_md">16sp</dimen>
+    <dimen name="text_sm">14sp</dimen>
+    <dimen name="text_xl">20sp</dimen>
+    <dimen name="text_xs">12sp</dimen>
+    <string name="accept_request">Accept</string>
+    <string name="app_name">SwapTime</string>
+    <string name="create_offer">Post Offer</string>
+    <string name="dashboard_title">Available Offers</string>
+    <string name="delete_offer">Delete Offer</string>
+    <string name="email">Email</string>
+    <string name="has_account">Already have an account? Login</string>
+    <string name="help_message">Your message</string>
+    <string name="help_request_sent">Request Sent</string>
+    <string name="incoming_requests">Incoming Requests</string>
+    <string name="login">Login</string>
+    <string name="login_button">Sign In</string>
+    <string name="logout">Logout</string>
+    <string name="manage_offers">Manage My Offers</string>
+    <string name="my_offers">My Offers</string>
+    <string name="my_skills">My Skills</string>
+    <string name="name">Name</string>
+    <string name="no_account">Don\'t have an account? Register</string>
+    <string name="no_requests">No help requests yet</string>
+    <string name="offer_category">Category</string>
+    <string name="offer_description">What do you need help with?</string>
+    <string name="offer_title">Title</string>
+    <string name="open_chat">Open Chat</string>
+    <string name="password">Password</string>
+    <string name="pending_requests">%d pending request(s)</string>
+    <string name="profile_title">My Profile</string>
+    <string name="register">Register</string>
+    <string name="register_button">Sign Up</string>
+    <string name="reject_request">Reject</string>
+    <string name="saved">Saved</string>
+    <string name="send_help_request">Request to Help</string>
+    <string name="sent_requests">Sent Requests</string>
+    <string name="submit_offer">Post Offer</string>
+    <string name="view_helper_profile">View Profile</string>
+    <string name="waiting_response">Awaiting response…</string>
+    <string name="welcome_message">Welcome to SwapTime</string>
+    <style name="TabTextStyle" parent="TextAppearance.Design.Tab">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="textAllCaps">false</item>
+    </style>
+    <style name="TextAppearance.SwapTime.Title" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.02</item>
+    </style>
+    <style name="Theme.SwapTime" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorPrimaryContainer">@color/primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/on_primary_container</item>
+
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+        <item name="colorSecondaryContainer">@color/secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/on_secondary_container</item>
+
+        <item name="colorTertiary">@color/tertiary</item>
+        <item name="colorOnTertiary">@color/on_tertiary</item>
+        <item name="colorTertiaryContainer">@color/tertiary_container</item>
+        <item name="colorOnTertiaryContainer">@color/on_tertiary_container</item>
+
+        
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorSurfaceVariant">@color/surface_variant</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/on_surface_variant</item>
+        <item name="colorOutline">@color/outline</item>
+        
+        
+        
+
+        
+        <item name="android:statusBarColor">?attr/colorSurface</item>
+        <item name="android:windowLightStatusBar">true</item>
+        
+        
+        <item name="materialCardViewStyle">@style/Widget.SwapTime.Card</item>
+    </style>
+    <style name="Widget.SwapTime.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="strokeWidth">0dp</item>
+        <item name="android:stateListAnimator">@null</item> 
+    </style>
+</resources>

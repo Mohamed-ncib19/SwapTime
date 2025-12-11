@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">SwapTime</string>
+    <string name="welcome_message">Welcome to SwapTime</string>
+    <!-- Auth -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="name">Name</string>
+    <string name="login_button">Sign In</string>
+    <string name="register_button">Sign Up</string>
+    <string name="no_account">Don\'t have an account? Register</string>
+    <string name="has_account">Already have an account? Login</string>
+    
+    <!-- Dashboard -->
+    <string name="dashboard_title">Available Offers</string>
+    <string name="create_offer">Post Offer</string>
+    
+    <!-- Create Offer -->
+    <string name="offer_title">Title</string>
+    <string name="offer_description">What do you need help with?</string>
+    <string name="offer_category">Category</string>
+    <string name="submit_offer">Post Offer</string>
+    
+    <!-- Help Requests (responses to offers) -->
+    <string name="send_help_request">Request to Help</string>
+    <string name="help_request_sent">Request Sent</string>
+    <string name="help_message">Your message</string>
+    <string name="waiting_response">Awaiting response…</string>
+    
+    <!-- Manage Offers -->
+    <string name="manage_offers">Manage My Offers</string>
+    <string name="incoming_requests">Incoming Requests</string>
+    <string name="accept_request">Accept</string>
+    <string name="reject_request">Reject</string>
+    <string name="view_helper_profile">View Profile</string>
+    <string name="open_chat">Open Chat</string>
+    <string name="delete_offer">Delete Offer</string>
+    <string name="no_requests">No help requests yet</string>
+    <string name="pending_requests">%d pending request(s)</string>
+    
+    <!-- Profile -->
+    <string name="profile_title">My Profile</string>
+    <string name="my_skills">My Skills</string>
+    <string name="my_offers">My Offers</string>
+    <string name="saved">Saved</string>
+    <string name="sent_requests">Sent Requests</string>
+    <string name="logout">Logout</string>
+</resources>

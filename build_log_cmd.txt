@@ -1,0 +1,62 @@
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:dataBindingMergeDependencyArtifactsDebug UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:dataBindingGenBaseClassesDebug UP-TO-DATE
+> Task :app:generateDebugBuildConfig UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+
+> Task :app:compileDebugJavaWithJavac FAILED
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+line 1:392 extraneous input '.' expecting {<EOF>, ';', K_ALTER, K_ANALYZE, K_ATTACH, K_BEGIN, K_COMMIT, K_CREATE, K_DELETE, K_DETACH, K_DROP, K_END, K_EXPLAIN, K_INSERT, K_PRAGMA, K_REINDEX, K_RELEASE, K_REPLACE, K_ROLLBACK, K_SAVEPOINT, K_SELECT, K_UPDATE, K_VACUUM, K_VALUES, K_WITH, UNEXPECTED_CHAR}
+E:\4eme\android\SWAPTIME\app\src\main\java\com\example\swaptime\data\model\Request.java:9: warning: id_user column references a foreign key but it is not part of an index. This may trigger full table scans whenever parent table is modified so you are highly advised to create an index that covers this column.
+public class Request {
+       ^
+E:\4eme\android\SWAPTIME\app\src\main\java\com\example\swaptime\data\model\Offer.java:12: warning: id_demande column references a foreign key but it is not part of an index. This may trigger full table scans whenever parent table is modified so you are highly advised to create an index that covers this column.
+public class Offer {
+       ^
+E:\4eme\android\SWAPTIME\app\src\main\java\com\example\swaptime\data\model\Offer.java:12: warning: id_user column references a foreign key but it is not part of an index. This may trigger full table scans whenever parent table is modified so you are highly advised to create an index that covers this column.
+public class Offer {
+       ^
+E:\4eme\android\SWAPTIME\app\src\main\java\com\example\swaptime\data\dao\RequestDao.java:82: error: extraneous input '.' expecting {<EOF>, ';', K_ALTER, K_ANALYZE, K_ATTACH, K_BEGIN, K_COMMIT, K_CREATE, K_DELETE, K_DETACH, K_DROP, K_END, K_EXPLAIN, K_INSERT, K_PRAGMA, K_REINDEX, K_RELEASE, K_REPLACE, K_ROLLBACK, K_SAVEPOINT, K_SELECT, K_UPDATE, K_VACUUM, K_VALUES, K_WITH, UNEXPECTED_CHAR}
+        LiveData<List<RequestWithUser>> getSavedRequestsWithUser(int userId);
+                                        ^
+E:\4eme\android\SWAPTIME\app\src\main\java\com\example\swaptime\data\dao\RequestDao.java:82: error: There is a problem with the query: [SQLITE_ERROR] SQL error or missing database (near ".": syntax error)
+        LiveData<List<RequestWithUser>> getSavedRequestsWithUser(int userId);
+                                        ^
+E:\4eme\android\SWAPTIME\app\src\main\java\com\example\swaptime\data\dao\RequestDao.java:82: error: Not sure how to convert a Cursor to this method's return type (androidx.lifecycle.LiveData<java.util.List<com.example.swaptime.data.model.RequestWithUser>>).
+        LiveData<List<RequestWithUser>> getSavedRequestsWithUser(int userId);
+                                        ^
+E:\4eme\android\SWAPTIME\app\src\main\java\com\example\swaptime\data\dao\RequestDao.java:82: error: Unused parameter: userId
+        LiveData<List<RequestWithUser>> getSavedRequestsWithUser(int userId);
+                                        ^
+4 errors
+6 warnings
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugJavaWithJavac'.
+> Compilation failed; see the compiler error output for details.
+
+* Try:
+> Run with --info option to get more log output.
+> Run with --scan to get full insights.
+
+BUILD FAILED in 3s
+17 actionable tasks: 1 executed, 16 up-to-date

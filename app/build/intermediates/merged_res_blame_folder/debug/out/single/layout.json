@@ -1,0 +1,82 @@
+[
+    {
+        "merged": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-mergeDebugResources-36:\\layout\\fragment_profile.xml",
+        "source": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-main-39:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-mergeDebugResources-36:\\layout\\fragment_manage_offers.xml",
+        "source": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-main-39:\\layout\\fragment_manage_offers.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-mergeDebugResources-36:\\layout\\dialog_user_profile.xml",
+        "source": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-main-39:\\layout\\dialog_user_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-mergeDebugResources-36:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-main-39:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-mergeDebugResources-36:\\layout\\fragment_request_list.xml",
+        "source": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-main-39:\\layout\\fragment_request_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-mergeDebugResources-36:\\layout\\item_request.xml",
+        "source": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-main-39:\\layout\\item_request.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-mergeDebugResources-36:\\layout\\view_part_user_header.xml",
+        "source": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-main-39:\\layout\\view_part_user_header.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-mergeDebugResources-36:\\layout\\item_manage_offer.xml",
+        "source": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-main-39:\\layout\\item_manage_offer.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-mergeDebugResources-36:\\layout\\fragment_dashboard.xml",
+        "source": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-main-39:\\layout\\fragment_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-mergeDebugResources-36:\\layout\\fragment_settings.xml",
+        "source": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-main-39:\\layout\\fragment_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-mergeDebugResources-36:\\layout\\fragment_create_request.xml",
+        "source": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-main-39:\\layout\\fragment_create_request.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-mergeDebugResources-36:\\layout\\fragment_login.xml",
+        "source": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-main-39:\\layout\\fragment_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-mergeDebugResources-36:\\layout\\item_help_request.xml",
+        "source": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-main-39:\\layout\\item_help_request.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-mergeDebugResources-36:\\layout\\activity_auth.xml",
+        "source": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-main-39:\\layout\\activity_auth.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-mergeDebugResources-36:\\layout\\fragment_notifications.xml",
+        "source": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-main-39:\\layout\\fragment_notifications.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-mergeDebugResources-36:\\layout\\fragment_register.xml",
+        "source": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-main-39:\\layout\\fragment_register.xml"
+    },
+    {
+        "merged": "com.example.swaptime.app-mergeDebugResources-36:/layout/fragment_chat.xml",
+        "source": "com.example.swaptime.app-main-39:/layout/fragment_chat.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-mergeDebugResources-36:\\layout\\item_message_received.xml",
+        "source": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-main-39:\\layout\\item_message_received.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-mergeDebugResources-36:\\layout\\fragment_chat.xml",
+        "source": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-main-39:\\layout\\fragment_chat.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-mergeDebugResources-36:\\layout\\item_message_sent.xml",
+        "source": "C:\\Users\\Ncib\\.gradle\\daemon\\8.2\\com.example.swaptime.app-main-39:\\layout\\item_message_sent.xml"
+    }
+]
